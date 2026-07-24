@@ -165,7 +165,11 @@ A Hospital ERP backend reconstructed from screenshots and rebuilt with Express a
 <br>
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=MOHAMMADARFATHWR&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-
+<img
+    src="github-jet.svg"
+    alt="GitHub Jet Heatmap"
+    width="100%"
+  />
 </div>
 
 ---
