@@ -65,7 +65,7 @@ I'm a Computer Science Engineering student at <b>VTU</b>, based in <b>Bengaluru,
 
 <div align="center">
 
-<img src="assets/orbit-stack.svg" alt="Animated 3D orbit of my tech stack: Python, PyTorch, OpenCV, React, Node.js, FastAPI, Socket.IO, YOLOv8, ROS 2, MySQL, Three.js, ONNX" width="100%" />
+<img src="orbit-stack.svg" alt="Animated 3D orbit of my tech stack: Python, PyTorch, OpenCV, React, Node.js, FastAPI, Socket.IO, YOLOv8, ROS 2, MySQL, Three.js, ONNX" width="100%" />
 
 <sub>Three orbits, twelve tools — nodes scale and fade as they swing front-to-back for a faux-3D depth effect.</sub>
 
