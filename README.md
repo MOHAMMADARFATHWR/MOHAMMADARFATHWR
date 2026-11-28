@@ -309,7 +309,7 @@ A Hospital ERP backend reconstructed from screenshots and rebuilt with Express a
 
 <div align="center">
 
-<img src="profile-3d-contrib/profile-night-rainbow.svg" alt="3D contribution graph" width="100%" />
+<img src="profile-night-rainbow.svg" alt="3D contribution graph" width="100%" />
 
 <br>
 
