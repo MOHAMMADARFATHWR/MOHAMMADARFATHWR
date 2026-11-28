@@ -295,9 +295,13 @@ A Hospital ERP backend reconstructed from screenshots and rebuilt with Express a
 
 <br>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=MOHAMMADARFATHWR&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+<img src="https://streak-stats.demolab.com/?user=MOHAMMADARFATHWR&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 
-<br><br>
+<br>
+
+<img src="https://github-profile-trophy.vercel.app/?username=MOHAMMADARFATHWR&theme=tokyonight&no-frame=true&no-bg=true&column=7&margin-w=8&margin-h=8" alt="GitHub trophies" width="100%" />
+
+<br>
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=MOHAMMADARFATHWR&theme=tokyo-night&hide_border=true&area=true&custom_title=Contribution%20Activity" alt="Contribution activity graph" width="100%" />
 
@@ -309,7 +313,7 @@ A Hospital ERP backend reconstructed from screenshots and rebuilt with Express a
 
 <div align="center">
 
-<img src="profile-night-rainbow.svg" alt="3D contribution graph" width="100%" />
+<img src="profile-3d-contrib/profile-night-rainbow.svg" alt="3D contribution graph" width="100%" />
 
 <br>
 
