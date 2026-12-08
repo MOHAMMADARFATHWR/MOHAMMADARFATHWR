@@ -130,6 +130,21 @@ I'm a Computer Science Engineering student at <b>VTU</b>, based in <b>Bengaluru,
 <!-- ============ PROJECTS ============ -->
 <h2 align="center">🚀 Featured Projects</h2>
 
+<!-- ============ RECENTLY ACTIVE PROJECTS ============ -->
+<h2 align="center">🧭 Recently Active Projects</h2>
+
+<p align="center"><sub>Based on my latest public commits from the past 180 days. Refreshed every Sunday and when this profile repository receives a comment.</sub></p>
+
+<!-- RECENT-PROJECTS:START -->
+| Project | What it is | Latest work | Updated |
+| --- | --- | --- | --- |
+| [aegis-0](https://github.com/MOHAMMADARFATHWR/aegis-0) | Offline-first Android safety, navigation, and rescue coordination | Add CameraX, improve UI rendering, and hardware support | 2026-12-08 |
+| [bengaluru-bmtc-explorer](https://github.com/MOHAMMADARFATHWR/bengaluru-bmtc-explorer) | Bengaluru transit and metro exploration app | feat(metro): add operational filtering and catalog | 2026-11-28 |
+| [RoadEye-Nexus](https://github.com/MOHAMMADARFATHWR/RoadEye-Nexus) | Android driver-assistance and vehicle telemetry project | refactor: improve Live Island launch and activity lifecycle | 2026-11-22 |
+<!-- RECENT-PROJECTS:END -->
+
+---
+
 <p align="center"><sub>Click any <b>▶</b> to peek under the hood.</sub></p>
 
 <table align="center" width="100%">
