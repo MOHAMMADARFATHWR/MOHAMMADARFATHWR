@@ -19,6 +19,8 @@
 
 **Full-stack development · Computer vision · Edge AI · Useful software for the real world**
 
+[About](#-about) · [Projects](#-selected-projects) · [Toolkit](#-tools-i-reach-for) · [Stats](#-github-at-a-glance) · [Contact](#-find-me)
+
 </div>
 
 ---
@@ -27,11 +29,11 @@
 
 I’m a Computer Science Engineering student at **VTU** in **Bengaluru, India**. I build across the stack, from real-time web platforms to Android and computer-vision systems. My favorite projects make complex systems feel practical: safer journeys, faster emergency response, better access to city information, and useful AI that can run close to the user.
 
-I enjoy moving between product design and implementation: shaping an interface, building the service behind it, and then making the whole thing resilient enough to work outside a demo.
+I enjoy moving between product design and implementation: shaping an interface, building the service behind it, and then making the whole thing resilient enough to work outside a demo. I’m also active in hackathons, especially the **Smart India Hackathon**.
 
 ## 🧭 Recently active
 
-This table is refreshed from my latest public commits. The scanner keeps up to ten repositories with authored commits in the last 180 days.
+<sub>Updated every Sunday from my public commits of the last 180 days (up to ten repositories).</sub>
 
 <!-- RECENT-PROJECTS:START -->
 <!-- Updated automatically from recent commits authored by this account. -->
@@ -44,15 +46,18 @@ This table is refreshed from my latest public commits. The scanner keeps up to t
 
 ## 🚀 Selected projects
 
-| Project | What I’m building | Stack |
+| Project | What it does | Stack |
 | --- | --- | --- |
-| [Aegis](https://github.com/MOHAMMADARFATHWR/aegis-0) | Offline-first Android safety and navigation, with mesh hazard reports and rescue coordination. | Kotlin · Android · Maps · On-device AI |
-| [Bengaluru Transit Explorer](https://github.com/MOHAMMADARFATHWR/bengaluru-bmtc-explorer) | A city transit companion exploring BMTC and metro networks, service state, and map layers. | Kotlin · Android · Maps |
-| [RoadEye](https://github.com/MOHAMMADARFATHWR/RoadEye-Nexus) | Driver-assistance and vehicle telemetry for Indian road conditions; companion models live in [roadeye_models](https://github.com/MOHAMMADARFATHWR/roadeye_models). | Android · YOLO · ROS 2 · ONNX |
-| [SafeLink](https://github.com/MOHAMMADARFATHWR/safe_link) | Emergency response experience for Bengaluru, with incident tracking and multilingual interfaces. | React · Node.js · Socket.IO |
-| [AgriTrace](https://github.com/MOHAMMADARFATHWR/agro_trace) | Traceable agricultural supply-chain workflows built for a Smart India Hackathon project. | Blockchain · Node.js |
-| [Urban Heat DSS](https://github.com/MOHAMMADARFATHWR/HeatShield-AI-UH-DSS-Urban-Heat-Decision-Support-System) | Decision support for urban heat, satellite observations, and community vulnerability. | Python · Geospatial · ML |
-| [Chrome Dashboard](https://github.com/MOHAMMADARFATHWR/chrome_dashboard) | A customizable new-tab dashboard with widgets and a carefully tuned interface. | JavaScript · Vite · Chrome Extensions |
+| [**Aegis**](https://github.com/MOHAMMADARFATHWR/aegis-0) | Offline-first Android safety and navigation, with mesh hazard reports and rescue coordination. | Kotlin · CameraX · Offline maps · On-device AI |
+| [**BMTC Bus Explorer**](https://github.com/MOHAMMADARFATHWR/bengaluru-bmtc-explorer) | Live buses, routes, stops and arrivals for Bengaluru, plus Namma Metro overlays and offline schedules. | Kotlin · Jetpack Compose · MapLibre · Room |
+| [**RoadEye**](https://github.com/MOHAMMADARFATHWR/roadeye_models) | Driver-assistance research prototype for Indian roads: perception, sensor fusion and driver alerts. | ROS 2 · C++ · YOLOv8 · ONNX |
+| [**RoadEye Nexus**](https://github.com/MOHAMMADARFATHWR/RoadEye-Nexus) | Android telemetry cockpit for RoadEye, combining phone sensors, GNSS and OBD-II data. | Kotlin · Jetpack Compose · Bluetooth · UDP |
+| [**SafeLink**](https://github.com/MOHAMMADARFATHWR/safe_link) | Emergency response for Bengaluru: citizens report, dispatchers assign, responders share live status. | React · Node.js · Socket.IO · MySQL · MongoDB |
+| [**AgriTrace 2.0**](https://github.com/MOHAMMADARFATHWR/agro_trace) | Farm-to-consumer traceability with QR passports and tamper detection (Smart India Hackathon). | Next.js · Express · Stacks · Clarity |
+| [**Urban Heat DSS**](https://github.com/MOHAMMADARFATHWR/HeatShield-AI-UH-DSS-Urban-Heat-Decision-Support-System) | Models urban heat and population vulnerability from satellite observations. | PINNs · NASA ECOSTRESS · Python |
+| [**Anima**](https://github.com/MOHAMMADARFATHWR/chrome_dashboard) | A Chrome new-tab dashboard with widgets. | JavaScript · Chrome Extension (MV3) |
+
+**Also built:** Gather, a multiplayer virtual space (Next.js · PixiJS · Socket.IO · Supabase) · Lane detection on the India Driving Dataset (DeepLabv3+) · appoloERP, a hospital ERP backend (Express · MySQL)
 
 <div align="center">
 
@@ -96,11 +101,9 @@ This table is refreshed from my latest public commits. The scanner keeps up to t
 
 ## 📊 GitHub at a glance
 
-These figures are generated into this repository by GitHub Actions from the public GitHub API, so the README does not depend on an external stats-card host.
-
 <div align="center">
 
-<img src="assets/stats/profile-stats.svg" alt="GitHub profile statistics: public repositories, followers, stars, and most-used language" width="100%">
+<img src="assets/stats/profile-stats.svg" alt="GitHub profile statistics card" width="100%">
 
 </div>
 
@@ -109,10 +112,6 @@ These figures are generated into this repository by GitHub Actions from the publ
 <div align="center">
 
 <img src="profile-3d-contrib/profile-night-rainbow.svg" alt="3D view of GitHub contributions" width="100%">
-
-<br>
-
-<img src="assets/graphics/github-jet.svg" alt="Animated GitHub contribution heatmap" width="100%">
 
 <br>
 
