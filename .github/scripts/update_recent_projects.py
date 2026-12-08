@@ -82,7 +82,7 @@ def main():
     lines = [
         START,
         "<!-- Updated automatically from recent commits authored by this account. -->",
-        "| Project | What it is | Latest work | Updated |",
+        "| Project | Focus | Latest work | Updated |",
         "| --- | --- | --- | --- |",
     ]
     if projects:

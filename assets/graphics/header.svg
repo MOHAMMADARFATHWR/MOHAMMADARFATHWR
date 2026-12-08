@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 150" role="img" aria-label="Purple and blue gradient header">
+  <defs><linearGradient id="g" x1="0" x2="1"><stop stop-color="#111827"/><stop offset=".52" stop-color="#4338ca"/><stop offset="1" stop-color="#0891b2"/></linearGradient></defs>
+  <path fill="url(#g)" d="M0 0h1200v108c-220 72-400-35-610 16S200 188 0 105z"/>
+  <circle cx="1040" cy="35" r="72" fill="#fff" opacity=".07"/><circle cx="1085" cy="72" r="38" fill="#fff" opacity=".06"/>
+</svg>

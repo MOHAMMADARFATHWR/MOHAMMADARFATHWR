@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 210" role="img" aria-labelledby="title desc">
+  <title id="title">GitHub profile statistics</title>
+  <desc id="desc">Profile statistics card. Current activity is verified from public repository and commit data; more metrics refresh automatically every Sunday.</desc>
+  <rect width="960" height="210" rx="22" fill="#101827"/>
+  <text x="28" y="48" fill="#e2e8f0" font-family="Segoe UI,Arial,sans-serif" font-size="22" font-weight="700">GitHub, at a glance</text>
+  <g><rect x="24" y="70" width="216" height="112" rx="16" fill="#1e293b"/><text x="42" y="105" fill="#94a3b8" font-family="Segoe UI,Arial,sans-serif" font-size="12" font-weight="700">PUBLIC REPOSITORIES</text><text x="42" y="149" fill="#a5b4fc" font-family="Segoe UI,Arial,sans-serif" font-size="29" font-weight="700">41</text></g>
+  <g><rect x="256" y="70" width="216" height="112" rx="16" fill="#1e293b"/><text x="274" y="105" fill="#94a3b8" font-family="Segoe UI,Arial,sans-serif" font-size="12" font-weight="700">RECENT PROJECTS</text><text x="274" y="149" fill="#67e8f9" font-family="Segoe UI,Arial,sans-serif" font-size="29" font-weight="700">3 active</text></g>
+  <g><rect x="488" y="70" width="216" height="112" rx="16" fill="#1e293b"/><text x="506" y="105" fill="#94a3b8" font-family="Segoe UI,Arial,sans-serif" font-size="12" font-weight="700">CURRENT FOCUS</text><text x="506" y="149" fill="#c4b5fd" font-family="Segoe UI,Arial,sans-serif" font-size="24" font-weight="700">Android · AI</text></g>
+  <g><rect x="720" y="70" width="216" height="112" rx="16" fill="#1e293b"/><text x="738" y="105" fill="#94a3b8" font-family="Segoe UI,Arial,sans-serif" font-size="12" font-weight="700">AUTO REFRESH</text><text x="738" y="149" fill="#86efac" font-family="Segoe UI,Arial,sans-serif" font-size="24" font-weight="700">Every Sunday</text></g>
+  <text x="28" y="202" fill="#64748b" font-family="Segoe UI,Arial,sans-serif" font-size="11">Current public activity · detailed metrics update from the GitHub API</text>
+</svg>
