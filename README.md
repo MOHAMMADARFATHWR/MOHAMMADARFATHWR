@@ -39,9 +39,16 @@ I enjoy moving between product design and implementation: shaping an interface, 
 <!-- Updated automatically from recent commits authored by this account. -->
 | Project | Focus | Latest work | Updated |
 | --- | --- | --- | --- |
-| [aegis-0](https://github.com/MOHAMMADARFATHWR/aegis-0) | Offline-first Android safety, navigation, and rescue coordination | Add CameraX, improve UI rendering, and hardware support | 2026-12-08 |
-| [bengaluru-bmtc-explorer](https://github.com/MOHAMMADARFATHWR/bengaluru-bmtc-explorer) | Bengaluru transit and metro exploration app | feat(metro): add operational filtering and catalog | 2026-11-28 |
-| [RoadEye-Nexus](https://github.com/MOHAMMADARFATHWR/RoadEye-Nexus) | Android driver-assistance and vehicle telemetry project | refactor: improve Live Island launch and activity lifecycle | 2026-11-22 |
+| [aegis-0](https://github.com/MOHAMMADARFATHWR/aegis-0) | Offline-first Android survival & field assistant (Kotlin/Compose) with on-device Gemma 4 (LiteRT-LM), PMTiles maps, sensor nav, DTN BLE/Nearby mesh, and passive RF OSINT. | feat: add CameraX, improve UI rendering, and hardware support | 2026-12-07 |
+| [bengaluru-bmtc-explorer](https://github.com/MOHAMMADARFATHWR/bengaluru-bmtc-explorer) | Offline-first Bengaluru BMTC bus tracking and route explorer built with Kotlin, Jetpack Compose, MapLibre Native, Room, and live GTFS-RT feeds. | feat(metro): add operational filtering and catalog | 2026-11-28 |
+| [StikSound-Android](https://github.com/MOHAMMADARFATHWR/StikSound-Android) | Native Android app built with Kotlin & Jetpack Compose to create and share WhatsApp sound stickers 100% locally on-device. | chore: initialize project structure | 2026-11-26 |
+| [RoadEye-Nexus](https://github.com/MOHAMMADARFATHWR/RoadEye-Nexus) | Android Kotlin & Jetpack Compose ADAS telemetry cockpit fusing IMU, 5 Hz barometer, road-noise RMS, GNSS, and ELM327 OBD-II powertrain data into CRC32-checksummed UDP streams and end-of-session trip analytics. | refactor: improve Live Island launch and activity lifecycle | 2026-11-22 |
+| [RoadEye-Watch](https://github.com/MOHAMMADARFATHWR/RoadEye-Watch) | Edge-AI mobile road-surface anomaly and pothole detector for Android featuring live bounding-box telemetry and hazard alerts. | Add files via upload | 2026-11-18 |
+| [CIPHERGUARD](https://github.com/MOHAMMADARFATHWR/CIPHERGUARD) | Interactive Zero-Trust Banking Gateway & 3D Cryptographic Pipeline Defense-in-depth simulation platform protecting financial transactions against Man-in-the-Middle (MITM), ciphertext tampering, replay attacks, and key forgery in real time. | feat: initialize project scaffold and base UI | 2026-11-01 |
+| [roadeye_models](https://github.com/MOHAMMADARFATHWR/roadeye_models) | all roadeye models | feat: initialize full-stack RoadEye ADAS architecture including ROS2 middleware, dashboard, AI inference engine, and firmware configuration. | 2026-08-24 |
+| [agro_trace](https://github.com/MOHAMMADARFATHWR/agro_trace) | JavaScript | first commit | 2026-08-17 |
+| [Cyber_shield_v_2](https://github.com/MOHAMMADARFATHWR/Cyber_shield_v_2) | > Democratizing automated zero-trust heuristic forensics, proactive brand navigation, and emergency incident recovery for ordinary citizens, digital banking consumers, and enterprises. | Update package.json dependencies and devDependencies | 2026-08-14 |
+| [cyber_shield](https://github.com/MOHAMMADARFATHWR/cyber_shield) | > Democratizing automated zero-trust heuristic forensics, proactive brand navigation, and emergency incident recovery for ordinary citizens, digital banking consumers, and enterprises. | feat: implement real-time network probing and scan persistence | 2026-08-14 |
 <!-- RECENT-PROJECTS:END -->
 
 ## 🚀 Selected projects
