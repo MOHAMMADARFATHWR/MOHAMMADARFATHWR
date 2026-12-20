@@ -39,6 +39,7 @@ I enjoy moving between product design and implementation: shaping an interface, 
 <!-- Updated automatically from recent commits authored by this account. -->
 | Project | Focus | Latest work | Updated |
 | --- | --- | --- | --- |
+| [nfc-x-advanced](https://github.com/MOHAMMADARFATHWR/nfc-x-advanced) | Advanced NFC tag reader, writer, and emulator web application built with React and Web NFC API. | feat(nfc): support multi-frame DESFire GET_VERSION and update start destination to scanner | 2026-12-13 |
 | [aegis-0](https://github.com/MOHAMMADARFATHWR/aegis-0) | Offline-first Android survival & field assistant (Kotlin/Compose) with on-device Gemma 4 (LiteRT-LM), PMTiles maps, sensor nav, DTN BLE/Nearby mesh, and passive RF OSINT. | feat: add CameraX, improve UI rendering, and hardware support | 2026-12-07 |
 | [bengaluru-bmtc-explorer](https://github.com/MOHAMMADARFATHWR/bengaluru-bmtc-explorer) | Offline-first Bengaluru BMTC bus tracking and route explorer built with Kotlin, Jetpack Compose, MapLibre Native, Room, and live GTFS-RT feeds. | feat(metro): add operational filtering and catalog | 2026-11-28 |
 | [StikSound-Android](https://github.com/MOHAMMADARFATHWR/StikSound-Android) | Native Android app built with Kotlin & Jetpack Compose to create and share WhatsApp sound stickers 100% locally on-device. | chore: initialize project structure | 2026-11-26 |
@@ -48,7 +49,6 @@ I enjoy moving between product design and implementation: shaping an interface, 
 | [roadeye_models](https://github.com/MOHAMMADARFATHWR/roadeye_models) | all roadeye models | feat: initialize full-stack RoadEye ADAS architecture including ROS2 middleware, dashboard, AI inference engine, and firmware configuration. | 2026-08-24 |
 | [agro_trace](https://github.com/MOHAMMADARFATHWR/agro_trace) | JavaScript | first commit | 2026-08-17 |
 | [Cyber_shield_v_2](https://github.com/MOHAMMADARFATHWR/Cyber_shield_v_2) | > Democratizing automated zero-trust heuristic forensics, proactive brand navigation, and emergency incident recovery for ordinary citizens, digital banking consumers, and enterprises. | Update package.json dependencies and devDependencies | 2026-08-14 |
-| [cyber_shield](https://github.com/MOHAMMADARFATHWR/cyber_shield) | > Democratizing automated zero-trust heuristic forensics, proactive brand navigation, and emergency incident recovery for ordinary citizens, digital banking consumers, and enterprises. | feat: implement real-time network probing and scan persistence | 2026-08-14 |
 <!-- RECENT-PROJECTS:END -->
 
 ## 🚀 Selected projects
