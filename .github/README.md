@@ -1,11 +1,11 @@
 <div align="center">
 
-<img src="assets/graphics/header.svg" alt="" width="100%" />
+<img src="../assets/graphics/header.svg" alt="" width="100%" />
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/profile/arfath_profile_card_vision_black.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/profile/arfath_profile_card.svg">
-  <img src="assets/profile/arfath_profile_card.svg" alt="Mohammad Arfath — full-stack and machine-learning engineer" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="../assets/profile/arfath_profile_card_vision_black.svg">
+  <source media="(prefers-color-scheme: light)" srcset="../assets/profile/arfath_profile_card.svg">
+  <img src="../assets/profile/arfath_profile_card.svg" alt="Mohammad Arfath — full-stack and machine-learning engineer" width="100%">
 </picture>
 
 <br>
@@ -69,7 +69,7 @@ I enjoy moving between product design and implementation: shaping an interface, 
 
 <div align="center">
 
-<img src="assets/graphics/orbit-stack.svg" alt="Animated orbit of selected technologies: Python, PyTorch, OpenCV, React, Node.js, FastAPI, Socket.IO, YOLO, ROS 2, MySQL, Three.js, and ONNX" width="100%">
+<img src="../assets/graphics/orbit-stack.svg" alt="Animated orbit of selected technologies: Python, PyTorch, OpenCV, React, Node.js, FastAPI, Socket.IO, YOLO, ROS 2, MySQL, Three.js, and ONNX" width="100%">
 
 </div>
 
@@ -103,7 +103,7 @@ I enjoy moving between product design and implementation: shaping an interface, 
 
 <div align="center">
 
-<img src="assets/stats/profile-stats.svg" alt="GitHub profile statistics card" width="100%">
+<img src="../assets/stats/profile-stats.svg" alt="GitHub profile statistics card" width="100%">
 
 </div>
 
@@ -111,7 +111,7 @@ I enjoy moving between product design and implementation: shaping an interface, 
 
 <div align="center">
 
-<img src="profile-3d-contrib/profile-night-rainbow.svg" alt="3D view of GitHub contributions" width="100%">
+<img src="../profile-3d-contrib/profile-night-rainbow.svg" alt="3D view of GitHub contributions" width="100%">
 
 <br>
 
@@ -132,6 +132,6 @@ I enjoy moving between product design and implementation: shaping an interface, 
 
 <sub>Thanks for stopping by. The profile art adapts to light and dark themes. ✨</sub>
 
-<img src="assets/graphics/footer.svg" alt="" width="100%">
+<img src="../assets/graphics/footer.svg" alt="" width="100%">
 
 </div>
